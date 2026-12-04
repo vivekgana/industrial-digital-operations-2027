@@ -1,0 +1,4 @@
+# Research backlog
+Every registry row requires a separate evidence record: buyer and pain, budget owner, three competitors and pricing, market sizing bottom-up, patent search keywords/CPC and claims, open-source alternatives/license, technical spike, unit economics, regulatory/safety risks, confidence and next gate. Use official vendor docs, public procurement, USPTO Patent Center/Google Patents/Espacenet, GitHub licenses and customer interviews. Record URLs and dates; do not treat search as legal FTO. No completed market/patent research claimed here.
+
+Priority queue: MCP firewall, agent metrics, tool privilege proxy, agent DLP, physical telemetry, K8s blast radius, synthetic telemetry, manufacturing semantic layer. For each: 3 interviews, competitor matrix, 2-hour spike, priced offer. Deferred entries get quarterly review only; do not purchase specialized equipment.
