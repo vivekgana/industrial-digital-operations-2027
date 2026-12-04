@@ -1,14 +1,14 @@
 id,opportunity,platform,demand,feasibility,capital_fit,time_to_revenue,founder_fit,score_100,stage,evidence
-IV-02,Pre-Runtime MCP Firewalls,SemanticShield,5,5,5,5,5,100.0,Validate now,Hypothesis; evidence pending
-IV-19,Agent Semantic Metric Layers (SLayer),SLayer,5,5,5,5,5,100.0,Validate now,Hypothesis; evidence pending
-IV-03,Non-Human Tool Privilege Proxies,SemanticShield,5,5,4,5,5,96.0,Validate now,Hypothesis; evidence pending
-IV-59,Browser-and-Prompt Agentic Data Loss Prevention (DLP) & Human-Gated Permission-Revocation Daemons,SemanticShield,5,4,5,5,5,95.0,Validate now,Hypothesis; evidence pending
-IV-01,Physical Manufacturing Semantic Layers,SLayer,5,4,4,5,5,91.0,Validate now,Hypothesis; evidence pending
-IV-37,Physical AI Telemetry Adapters,SemanticMotion,5,4,4,5,5,91.0,Validate now,Hypothesis; evidence pending
-IV-62,In-VPC Procedural Practice-Skill Compilers & Cell-Level Cryptographic Provenance Engines for Native Office Deliverables,SemanticForge,5,4,4,4,5,87.0,Validate now,Hypothesis; evidence pending
-IV-17,K8s Blast-Radius Daemons,SemanticShield,4,4,5,4,5,86.0,Validate now,Hypothesis; evidence pending
-IV-53,Non-Invasive Synthetic Attack Telemetry Injection Oracles,SemanticShield,4,4,5,4,5,86.0,Validate now,Hypothesis; evidence pending
-IV-04,SKU-Level Product Compliance Passports,SemanticPassport,4,4,5,4,4,84.0,Research,Hypothesis; evidence pending
+IV-02,Pre-Runtime MCP Firewalls,SemanticShield,4,5,4,4,5,87.0,Validate now,Desk research 2026-12-04; research/top-10/IV-02.md; customer validation pending
+IV-19,Agent Semantic Metric Layers (SLayer),SLayer,4,5,4,4,5,87.0,Validate now,Desk research 2026-12-04; research/top-10/IV-19.md; customer validation pending
+IV-03,Non-Human Tool Privilege Proxies,SemanticShield,4,4,4,4,5,82.0,Research,Desk research 2026-12-04; research/top-10/IV-03.md; customer validation pending
+IV-59,Browser-and-Prompt Agentic Data Loss Prevention (DLP) & Human-Gated Permission-Revocation Daemons,SemanticShield,4,3,4,3,5,73.0,Research,Desk research 2026-12-04; research/top-10/IV-59.md; customer validation pending
+IV-01,Physical Manufacturing Semantic Layers,SLayer,4,3,4,3,5,73.0,Research,Desk research 2026-12-04; research/top-10/IV-01.md; customer validation pending
+IV-37,Physical AI Telemetry Adapters,SemanticMotion,4,4,4,3,5,78.0,Research,Desk research 2026-12-04; research/top-10/IV-37.md; customer validation pending
+IV-62,In-VPC Procedural Practice-Skill Compilers & Cell-Level Cryptographic Provenance Engines for Native Office Deliverables,SemanticForge,3,4,4,3,5,73.0,Research,Desk research 2026-12-04; research/top-10/IV-62.md; customer validation pending
+IV-17,K8s Blast-Radius Daemons,SemanticShield,3,4,4,3,4,71.0,Research,Desk research 2026-12-04; research/top-10/IV-17.md; customer validation pending
+IV-53,Non-Invasive Synthetic Attack Telemetry Injection Oracles,SemanticShield,3,4,4,3,4,71.0,Research,Desk research 2026-12-04; research/top-10/IV-53.md; customer validation pending
+IV-04,SKU-Level Product Compliance Passports,SemanticPassport,4,5,4,3,4,81.0,Research,Desk research 2026-12-04; research/top-10/IV-04.md; customer validation pending
 IV-25,Headless App State Proxies,SemanticShield,4,4,5,4,4,84.0,Research,Hypothesis; evidence pending
 IV-46,Semantic Web DOM Compilers,SemanticForge,4,4,5,4,4,84.0,Research,Hypothesis; evidence pending
 IV-27,Parametric CAD Compilers,SemanticForge,4,4,4,4,4,80.0,Research,Hypothesis; evidence pending
